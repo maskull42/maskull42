@@ -2,7 +2,7 @@
 
 I work at the intersection of historical reconstruction, model evaluation, and human judgment. My doctoral research asks whether AI can help recover historically silenced voices without repeating the distortions of the archive.
 
-I am an NWO-funded PhD candidate at Vrije Universiteit Amsterdam, working at the intersection of the humanities and artificial intelligence, and a Lecturer-Researcher in AI Ethics at HZ University of Applied Sciences. At HZ, I co-created and manage the AI Ethics minor, offered nationally to students across Dutch institutions through Kies op Maat. I also serve as a Board Member on the national board of PhD Network Netherlands.
+I am an NWO-funded PhD candidate at Vrije Universiteit Amsterdam, working at the intersection of the humanities and artificial intelligence, and a Lecturer-Researcher in AI and AI Ethics at HZ University of Applied Sciences. At HZ, I co-created and manage the AI Ethics minor, offered nationally to students across Dutch institutions through Kies op Maat. I also serve as a Board Member on the national board of PhD Network Netherlands.
 
 ## Selected work
 
